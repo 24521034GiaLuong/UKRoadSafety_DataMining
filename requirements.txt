@@ -1,10 +1,10 @@
 pandas
 numpy
 pyodbc
+python-dotenv
 scikit-learn
 matplotlib
 seaborn
 jupyter
 ipykernel
 joblib
-python-dotenv
