@@ -1,0 +1,10 @@
+pandas
+numpy
+pyodbc
+scikit-learn
+matplotlib
+seaborn
+jupyter
+ipykernel
+joblib
+python-dotenv
