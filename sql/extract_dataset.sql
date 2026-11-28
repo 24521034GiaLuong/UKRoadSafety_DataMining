@@ -1,0 +1,1 @@
+-- Dành cho truy vấn trích xuất dữ liệu từ UKRoadSafety_DW_NoSK.
