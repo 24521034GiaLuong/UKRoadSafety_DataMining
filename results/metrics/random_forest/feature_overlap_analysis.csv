@@ -1,0 +1,4 @@
+split,records,unique_combinations,repeated_combinations,mixed_label_combinations,records_in_mixed_combinations,mixed_record_share,empirical_majority_accuracy
+Train,311349,166227,42679,22907,134466,0.43188190744148847,0.8767203363428179
+Validation,100927,70474,13907,7043,27015,0.26766871104857964,0.9107770963171401
+Train + Validation,412276,206098,55840,30496,193309,0.46888249619187145,0.8666014999660422

@@ -1,0 +1,2 @@
+config_name,selection_criterion,mean_validation_macro_f1,std_validation_macro_f1,mean_validation_accuracy,mean_serious_recall,mean_fatal_recall,mean_macro_f1_gap,mean_training_time_seconds,random_state
+RF_N300_D20_L1_Gini_B,mean_validation_macro_f1,0.3727272842050886,0.0007289128880433457,0.5874879863663837,0.3339330419654602,0.2966711051930759,0.17083063655572356,14.792376260000946,42

@@ -1,0 +1,2 @@
+config_name,random_state,train_samples,test_samples,final_train_macro_f1,test_accuracy,test_macro_f1,serious_recall,fatal_recall,macro_f1_gap,training_time_seconds
+RF_N300_D20_L1_Gini_B,42,412276,101525,0.5219741754659343,0.5655355823688747,0.3655213999289722,0.3306339565717915,0.3262216104611149,0.15645277553696207,20.801400900000772
