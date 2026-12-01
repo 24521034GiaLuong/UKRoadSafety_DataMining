@@ -1,98 +1,58 @@
+"""Trích xuất và chia dữ liệu theo năm; chỉ chạy khi thực thi trực tiếp."""
+
+if __package__:
+    from .duongdan import artifact_name
+else:
+    from duongdan import artifact_name
 
 from pathlib import Path
 
 import pandas as pd
 
-from db_connection import get_connection
+if __package__:
+    from .db_connection import get_connection
+    from .preprocessing import SPLIT_YEARS, validate_datasets
+else:
+    from db_connection import get_connection
+    from preprocessing import SPLIT_YEARS, validate_datasets
 
-# Đường dẫn đến file SQL
-sql_path = (
-    Path(__file__).resolve().parent.parent
-    / "sql"
-    / "extract_dataset.sql"
-)
+PROJECT_DIR = Path(__file__).resolve().parent.parent
 
-# Đọc câu truy vấn SQL
-query = sql_path.read_text(encoding="utf-8")
 
-# Kết nối và lấy dữ liệu
-with get_connection() as conn:
-    cursor = conn.cursor()
-    cursor.execute(query)
+def extract_dataset() -> pd.DataFrame:
+    query = (PROJECT_DIR / "sql" / "extract_dataset.sql").read_text(encoding="utf-8")
+    with get_connection() as conn:
+        cursor = conn.cursor()
+        cursor.execute(query)
+        columns = [column[0] for column in cursor.description]
+        return pd.DataFrame.from_records(
+            (tuple(row) for row in cursor.fetchall()), columns=columns
+        )
 
-    columns = [column[0] for column in cursor.description]
-    rows = cursor.fetchall()
 
-    df = pd.DataFrame.from_records(
-        (tuple(row) for row in rows),
-        columns=columns
+def split_by_year(df: pd.DataFrame) -> tuple[pd.DataFrame, ...]:
+    datasets = tuple(
+        df.loc[df["year"].between(start, end)].copy()
+        for start, end in SPLIT_YEARS.values()
     )
-
-# Hiển thị kết quả
-print("Số dòng:", len(df))
-print("Số cột:", len(df.columns))
-print("\n5 dòng đầu tiên:")
-print(df.head())
-
-print("\nDanh sách cột:")
-print(df.columns.tolist())
-
-# 1. Kiểm tra kích thước dữ liệu
-print("Kích thước:", df.shape)
-
-# 2. Kiểm tra bản ghi trùng
-print("Collision ID trùng:", df["collision_id"].duplicated().sum())
-
-# 3. Kiểm tra giá trị NULL
-print("\nGiá trị NULL:")
-print(df.isnull().sum())
-
-# 4. Kiểm tra phân bố mức độ nghiêm trọng
-print("\nPhân bố Severity:")
-print(df["severity"].value_counts())
-
-# 5. Kiểm tra số lượng theo năm
-print("\nSố lượng theo năm:")
-print(df["year"].value_counts().sort_index())
-
-# 6. Kiểm tra phân bố Severity theo năm
-print("\nSeverity theo năm:")
-print(pd.crosstab(df["year"], df["severity"]))
+    if sum(len(split) for split in datasets) != len(df):
+        raise ValueError("Dữ liệu chứa năm thiếu hoặc ngoài giai đoạn 2021–2025.")
+    validate_datasets(datasets)
+    return datasets
 
 
-# ==========================================
-# CHIA DATASET THEO THỜI GIAN
-# ==========================================
+def main() -> None:
+    df = extract_dataset()
+    datasets = split_by_year(df)
+    output_dir = PROJECT_DIR / "data" / "processed"
+    output_dir.mkdir(parents=True, exist_ok=True)
+    for name, split in zip(SPLIT_YEARS, datasets):
+        split.to_csv(output_dir / artifact_name(f"{name}.csv"), index=False)
+        print(f"{name.capitalize()}: {split.shape}")
+    print("Phân bố severity:")
+    print(df["severity"].value_counts())
+    print("Đã lưu ba tập dữ liệu.")
 
-train_df = df[df["year"].between(2021, 2023)].copy()
-val_df = df[df["year"] == 2024].copy()
-test_df = df[df["year"] == 2025].copy()
 
-# Kiểm tra dữ liệu không bị thiếu khi chia
-assert len(train_df) + len(val_df) + len(test_df) == len(df)
-
-# Kiểm tra không có tai nạn xuất hiện ở nhiều tập
-assert set(train_df["collision_id"]).isdisjoint(val_df["collision_id"])
-assert set(train_df["collision_id"]).isdisjoint(test_df["collision_id"])
-assert set(val_df["collision_id"]).isdisjoint(test_df["collision_id"])
-
-print("\n=== DATA SPLITTING ===")
-print("Train:", train_df.shape)
-print("Validation:", val_df.shape)
-print("Test:", test_df.shape)
-
-# Lưu vào thư mục data/processed
-from pathlib import Path
-
-output_dir = (
-    Path(__file__).resolve().parent.parent
-    / "data"
-    / "processed"
-)
-output_dir.mkdir(parents=True, exist_ok=True)
-
-train_df.to_csv(output_dir / "train.csv", index=False)
-val_df.to_csv(output_dir / "validation.csv", index=False)
-test_df.to_csv(output_dir / "test.csv", index=False)
-
-print("\nĐã lưu 3 tập dữ liệu thành công!")
+if __name__ == "__main__":
+    main()

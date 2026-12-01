@@ -1,0 +1,4 @@
+actual / predicted,Slight,Serious,Fatal
+Slight,49129,23297,2455
+Serious,12810,11075,1306
+Fatal,381,850,222
