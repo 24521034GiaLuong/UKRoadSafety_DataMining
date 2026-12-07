@@ -1,0 +1,15 @@
+[
+  "hour",
+  "month",
+  "day_of_week",
+  "speed_limit",
+  "number_of_vehicles",
+  "season",
+  "weather",
+  "road_type",
+  "urban_rural",
+  "is_junction",
+  "surface",
+  "light",
+  "is_rush_hour"
+]

@@ -3,6 +3,7 @@ numpy
 pyodbc
 python-dotenv
 scikit-learn
+imbalanced-learn
 matplotlib
 seaborn
 jupyter
