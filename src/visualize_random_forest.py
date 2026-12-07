@@ -111,22 +111,25 @@ def confusion_matrix():
 
 
 def classification_performance():
-    report = pd.read_csv(METRICS / "test_classification_report.csv", index_col="Class")
-    metrics = ["Precision", "Recall", "F1-score"]
-    scores = report.loc[CLASSES, metrics]
+    counts = pd.read_csv(METRICS / "test_confusion_matrix.csv", index_col="Actual")
+    counts = counts.loc[CLASSES, CLASSES]
+    actual = counts.sum(axis=1)
+    predicted = counts.sum(axis=0)
     fig, ax = plt.subplots(figsize=(9, 4.8), constrained_layout=True)
     positions = np.arange(len(CLASSES))
-    width = 0.26
-    for offset, metric, color in zip((-1, 0, 1), metrics, (GRAY_BLUE, "#ADB5BC", BLUE)):
-        values = scores[metric]
-        bars = ax.bar(positions + offset * width, values, width=width * 0.94,
-                      color=color, label=metric)
-        ax.bar_label(bars, labels=[percent(value) for value in values],
-                     padding=4, fontsize=9)
+    width = 0.34
+    for values, offset, label, color in [
+        (actual, -width / 2, "Thực tế", BLUE),
+        (predicted, width / 2, "Dự đoán", ACCENT),
+    ]:
+        bars = ax.bar(positions + offset, values, width=width, color=color, label=label)
+        ax.bar_label(bars, labels=[f"{n:,}".replace(",", ".") for n in values], padding=4)
     ax.set_xticks(positions, labels=CLASSES)
-    ax.set(title="Hiệu quả phân loại trên Test 2025", ylabel="Giá trị chỉ số", ylim=(0, 1))
-    ax.legend(loc="upper right", ncol=3, frameon=False)
-    percent_axis(ax, "y")
+    ax.set(title="Số vụ thực tế và dự đoán của Random Forest trên Test 2025",
+           ylabel="Số vụ tai nạn", ylim=(0, max(actual.max(), predicted.max()) * 1.14))
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda n, _: f"{n:,.0f}".replace(",", ".")))
+    ax.grid(axis="y", color="#E3E8EC", linewidth=0.7)
+    ax.legend(loc="upper right", ncol=2, frameon=False)
     save(fig, "04_classification_performance.png")
 
 

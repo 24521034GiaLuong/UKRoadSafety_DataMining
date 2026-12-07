@@ -6,31 +6,64 @@ Dự án sử dụng Decision Tree và Random Forest để phân loại mức đ
 
 ```text
 UKRoadSafety_DataMining/
+├── .vscode/                      # Cấu hình VS Code của dự án
 ├── data/
-│   ├── raw/                  # Dữ liệu trích xuất từ kho
-│   └── processed/            # Dữ liệu sau tiền xử lý
-├── src/
-│   ├── __init__.py
-│   ├── db_connection.py      # Cấu hình kết nối SQL Server
-│   ├── data_extraction.py    # Trích xuất dữ liệu
-│   ├── preprocessing.py      # Tiền xử lý dùng chung
-│   └── evaluation.py         # Đánh giá mô hình
+│   ├── raw/                      # Dữ liệu thô trích xuất từ SQL Server
+│   └── processed/                # train.csv, validation.csv và test.csv
+├── models/                       # Mô hình và kết quả trung gian lưu cục bộ
+│   ├── random_forest/            # Các pipeline Random Forest đã huấn luyện
+│   ├── random_forest_improved/   # Điểm dự đoán trên tập validation
+│   └── toiuucayquyetdinh/        # Cấu hình Decision Tree đã tối ưu
 ├── notebooks/
 │   ├── decision_tree.ipynb
 │   └── random_forest.ipynb
-├── models/                   # Mô hình đã huấn luyện
 ├── results/
-│   ├── figures/              # Biểu đồ
-│   └── metrics/              # Chỉ số đánh giá
+│   ├── figures/                  # Biểu đồ kết quả
+│   │   ├── random_forest/
+│   │   │   └── report/           # Biểu đồ Random Forest dùng trong báo cáo
+│   │   ├── sosanhthuctevadudoan/
+│   │   └── toiuucayquyetdinh/
+│   └── metrics/                  # Chỉ số đánh giá, ma trận nhầm lẫn và dự đoán
+│       ├── random_forest/
+│       └── toiuucayquyetdinh/
 ├── sql/
 │   └── extract_dataset.sql
+├── src/
+│   ├── __init__.py
+│   ├── db_connection.py          # Kết nối SQL Server
+│   ├── data_extraction.py        # Trích xuất dữ liệu
+│   ├── preprocessing.py          # Tiền xử lý dùng chung
+│   ├── evaluation.py             # Đánh giá mô hình
+│   ├── duongdan.py               # Đường dẫn dữ liệu, mô hình và kết quả
+│   ├── huanluyenmohinh.py
+│   ├── dudoancayquyetdinh.py
+│   ├── toiuucayquyetdinh.py
+│   ├── trucquanhoacayquyetdinh.py
+│   ├── sosanhthuctevadudoan.py
+│   ├── fataltheothang.py
+│   └── visualize_random_forest.py
+├── thucnghiemdecisiontree/       # Thực nghiệm và tài liệu bàn giao Decision Tree
+│   ├── src/                      # Tiền xử lý, huấn luyện, đánh giá và phân tích cây
+│   ├── figures/
+│   │   └── baocao/
+│   ├── metrics/
+│   │   ├── cautruccay/
+│   │   ├── danhgia/
+│   │   └── huanluyen/
+│   ├── baocaobangiao.md
+│   ├── danhmucbangiao.json
+│   ├── danhsachcommit.txt
+│   ├── kehoachgit.md
+│   ├── thuvien.txt
+│   └── README.md
+├── .env.example                  # Mẫu cấu hình kết nối SQL Server
 ├── .gitignore
-├── .env.example
+├── huongdanfile.md               # Hướng dẫn tra cứu tệp và bàn giao Decision Tree
 ├── requirements.txt
 └── README.md
 ```
 
-Các thư mục lưu dữ liệu, mô hình và kết quả có tệp `.gitkeep` để hai thành viên dùng chung cấu trúc qua Git/GitHub. Mỗi thành viên dùng tệp `.env` riêng trên máy của mình.
+Cây trên liệt kê các thư mục chính của dự án. Git giữ cấu trúc `data/` và `models/` bằng tệp `.gitkeep`. Các tệp dữ liệu, mô hình và cấu hình kết nối `.env` được lưu riêng trên từng máy.
 
 ## Cài đặt môi trường trên Windows
 

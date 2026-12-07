@@ -1,0 +1,16 @@
+﻿Đặc trưng,Ứng viên Decision Tree,Chọn Decision Tree,MDI Decision Tree,Ứng viên Random Forest,Chọn Random Forest,MDI Random Forest
+hour,True,True,0.1441219042033616,True,True,0.16814811630435117
+month,True,False,,True,True,0.10802137117286487
+day_of_week,True,False,,True,True,0.1367825501835672
+speed_limit,True,True,0.39449687108734416,True,True,0.11502233814649672
+number_of_vehicles,True,True,0.2564706984778991,True,True,0.09386263419962748
+season,True,False,,True,True,0.06211985431662362
+weather,True,False,,True,True,0.04742685825687818
+road_type,True,True,0.1163496180989488,True,True,0.05420801095808571
+urban_rural,True,False,,True,True,0.06988145931720871
+is_junction,False,False,,True,True,0.03172539867806497
+surface,True,False,,True,True,0.04136961992394898
+light,True,True,0.08856090813244645,True,True,0.04948908789090408
+is_rush_hour,True,False,,True,True,0.02194270065137824
+is_weekend,True,False,,True,False,
+high_risk_environment,False,False,,True,False,
