@@ -1,0 +1,49 @@
+﻿encoded_feature,original_feature,importance,encoded_index
+numeric__month,month,0.043917676178995425,0
+numeric__hour,hour,0.08441578027919358,1
+numeric__speed_limit,speed_limit,0.39538533901081757,2
+numeric__number_of_vehicles,number_of_vehicles,0.18982822454160814,3
+categorical__day_of_week_Friday,day_of_week,0.0034685796550531817,4
+categorical__day_of_week_Monday,day_of_week,0.005478938246687378,5
+categorical__day_of_week_Saturday,day_of_week,0.007041723584227718,6
+categorical__day_of_week_Sunday,day_of_week,0.003786509084165677,7
+categorical__day_of_week_Thursday,day_of_week,0.005441532090106183,8
+categorical__day_of_week_Tuesday,day_of_week,0.006402372745740616,9
+categorical__day_of_week_Wednesday,day_of_week,0.007861043117716363,10
+categorical__season_Autumn,season,0.00617432019165204,11
+categorical__season_Spring,season,0.005594626037124865,12
+categorical__season_Summer,season,0.007431975148892064,13
+categorical__season_Winter,season,0.004695229747063525,14
+categorical__urban_rural_Rural,urban_rural,0.015731075731902536,15
+categorical__urban_rural_Unallocated,urban_rural,0.0,16
+categorical__urban_rural_Unknown,urban_rural,0.0,17
+categorical__urban_rural_Urban,urban_rural,0.007145816551915557,18
+categorical__road_type_Dual carriageway,road_type,0.01550688834821203,19
+categorical__road_type_One way street,road_type,0.0008483917709313287,20
+categorical__road_type_Roundabout,road_type,0.0058799891120328495,21
+categorical__road_type_Single carriageway,road_type,0.029941165342776438,22
+categorical__road_type_Slip road,road_type,0.00045763945029965496,23
+categorical__road_type_Unknown,road_type,0.01837465726942868,24
+categorical__weather_Fine + high winds,weather,0.0033854176581201325,25
+categorical__weather_Fine no high winds,weather,0.009399924694497545,26
+categorical__weather_Fog or mist,weather,0.001017700520556873,27
+categorical__weather_Other,weather,0.0022392494195933314,28
+categorical__weather_Raining + high winds,weather,0.001017854238122727,29
+categorical__weather_Raining no high winds,weather,0.00728524696712942,30
+categorical__weather_Snowing + high winds,weather,0.0,31
+categorical__weather_Snowing no high winds,weather,0.0006293612207360884,32
+categorical__weather_Unknown,weather,0.004472581703121556,33
+categorical__surface_Dry,surface,0.00556794656572222,34
+categorical__surface_Flood 3cm+,surface,0.0,35
+categorical__surface_Frost or ice,surface,0.006881295112370116,36
+categorical__surface_Snow,surface,0.0,37
+categorical__surface_Unknown,surface,0.0025097010817062885,38
+categorical__surface_Wet or damp,surface,0.005451046020332872,39
+categorical__light_Darkness - lighting unknown,light,0.003041353831113001,40
+categorical__light_Darkness - lights lit,light,0.0009354909950794119,41
+categorical__light_Darkness - lights unlit,light,0.0,42
+categorical__light_Darkness - no lighting,light,0.018575340300665166,43
+categorical__light_Daylight,light,0.03496608712418895,44
+categorical__light_Unknown,light,0.0,45
+binary__is_weekend,is_weekend,0.007020544426385204,46
+binary__is_rush_hour,is_rush_hour,0.014794364884015728,47

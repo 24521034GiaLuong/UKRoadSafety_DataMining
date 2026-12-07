@@ -1,0 +1,10 @@
+﻿split,actual_label,Slight,Serious,Fatal
+train,Slight,163393,68616,6687
+train,Serious,34353,30800,2902
+train,Fatal,1213,2502,883
+validation,Slight,50921,22773,2164
+validation,Serious,12037,10522,1008
+validation,Fatal,418,861,223
+test,Slight,49869,22961,2051
+test,Serious,13077,11047,1067
+test,Fatal,402,842,209

@@ -1,0 +1,192 @@
+{
+  "role": "feature_analysis_probe",
+  "official_model": false,
+  "parameters": {
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 10,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 20,
+    "min_samples_split": 50,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 42,
+    "splitter": "best"
+  },
+  "fit_seconds": 11.004714899987448,
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "train_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "permutation_split": "validation",
+  "n_repeats": 10,
+  "random_state": 42,
+  "standard_deviation_ddof": 0,
+  "test_used_for_importance": false,
+  "selected_features": [
+    "month",
+    "hour",
+    "speed_limit",
+    "number_of_vehicles",
+    "day_of_week",
+    "season",
+    "urban_rural",
+    "road_type",
+    "weather",
+    "surface",
+    "light",
+    "is_weekend",
+    "is_rush_hour"
+  ],
+  "required_raw_inputs": [
+    "month",
+    "hour",
+    "speed_limit",
+    "number_of_vehicles",
+    "day_of_week",
+    "urban_rural",
+    "road_type",
+    "weather",
+    "surface",
+    "light"
+  ],
+  "regeneration": [
+    {
+      "feature": "season",
+      "equal": 311349,
+      "different": 0,
+      "n": 311349
+    },
+    {
+      "feature": "is_weekend",
+      "equal": 311349,
+      "different": 0,
+      "n": 311349
+    },
+    {
+      "feature": "is_rush_hour",
+      "equal": 311349,
+      "different": 0,
+      "n": 311349
+    }
+  ],
+  "rules": {
+    "season": {
+      "Spring": [
+        3,
+        4,
+        5
+      ],
+      "Summer": [
+        6,
+        7,
+        8
+      ],
+      "Autumn": [
+        9,
+        10,
+        11
+      ],
+      "Winter": [
+        12,
+        1,
+        2
+      ]
+    },
+    "is_weekend": [
+      "Saturday",
+      "Sunday"
+    ],
+    "is_rush_hour": [
+      7,
+      8,
+      9,
+      16,
+      17,
+      18
+    ]
+  },
+  "rules_are_original_etl": false,
+  "shapes": [
+    [
+      311349,
+      48
+    ],
+    [
+      100927,
+      48
+    ],
+    [
+      101525,
+      48
+    ]
+  ],
+  "numeric_medians": {
+    "month": 7.0,
+    "hour": 15.0,
+    "speed_limit": 30.0,
+    "number_of_vehicles": 2.0
+  },
+  "depth": 10,
+  "nodes": 1289,
+  "leaves": 645,
+  "decision_nodes": 644,
+  "root": {
+    "feature": "numeric__speed_limit",
+    "threshold": 35.0,
+    "impurity": 0.6666666666660903,
+    "n_samples": 311349,
+    "weighted_samples": 311349.0000000846
+  },
+  "validation_reference_f1": {
+    "slight_f1": 0.6669049820874877,
+    "serious_f1": 0.26797562626946514,
+    "fatal_f1": 0.06381872986176074,
+    "macro_f1": 0.3328997794062379
+  },
+  "feature_selection_ranking": "Train aggregated MDI, stable descending",
+  "top10": [
+    "speed_limit",
+    "number_of_vehicles",
+    "hour",
+    "road_type",
+    "light",
+    "month",
+    "day_of_week",
+    "weather",
+    "season",
+    "urban_rural"
+  ],
+  "top5": [
+    "speed_limit",
+    "number_of_vehicles",
+    "hour",
+    "road_type",
+    "light"
+  ],
+  "dependency_test": {
+    "features": [
+      "season",
+      "is_weekend",
+      "is_rush_hour"
+    ],
+    "required_inputs": [
+      "month",
+      "day_of_week",
+      "hour"
+    ],
+    "output_shape": [
+      100,
+      3
+    ]
+  },
+  "fitted_state_unchanged_after_permutation": true,
+  "model_sha256": "bcb3926fd7131427ee00f518ff4ac1fdd10e7bfc8ae14f80ec62ee50fa26e44d"
+}
