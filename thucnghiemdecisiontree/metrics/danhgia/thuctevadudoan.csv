@@ -1,0 +1,4 @@
+﻿label,actual_count,predicted_count,difference_count,absolute_difference_count,difference_percent,absolute_difference_percent
+Slight,74881,63348,-11533,11533,-15.4017708096847,15.4017708096847
+Serious,25191,34850,9659,9659,38.3430590290183,38.3430590290183
+Fatal,1453,3327,1874,1874,128.97453544390916,128.97453544390916

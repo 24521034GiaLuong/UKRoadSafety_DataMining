@@ -1,0 +1,33 @@
+﻿case_id,collision_id,step,node_id,entropy,n_samples,weighted_n_samples,encoded_feature,original_feature,sample_feature_value,threshold,operator,branch,next_node_id
+train_slight,2021010287148,0,0,1.4317767001575359,311349,511831.0,numeric__speed_limit,speed_limit,30.0,35.0,<=,left,1.0
+train_slight,2021010287148,1,1,1.3016695390301694,216565,327555.0,numeric__number_of_vehicles,number_of_vehicles,3.0,1.5,>,right,275.0
+train_slight,2021010287148,2,275,1.1959803084700253,152446,213968.0,categorical__road_type_Unknown,road_type,0.0,0.5,<=,left,276.0
+train_slight,2021010287148,3,276,1.2057927893676403,146489,207347.0,numeric__number_of_vehicles,number_of_vehicles,3.0,2.5,>,right,394.0
+train_slight,2021010287148,4,394,1.3897023288610426,14469,22761.0,categorical__light_Daylight,light,0.0,0.5,<=,left,395.0
+train_slight,2021010287148,5,395,1.4546677707453726,4458,7508.0,numeric__speed_limit,speed_limit,30.0,25.0,>,right,415.0
+train_slight,2021010287148,6,415,1.487001782367831,3649,6351.0,numeric__number_of_vehicles,number_of_vehicles,3.0,4.5,<=,left,416.0
+train_slight,2021010287148,7,416,1.463560194964169,3338,5658.0,categorical__light_Darkness - no lighting,light,0.0,0.5,<=,left,417.0
+train_slight,2021010287148,8,417,1.4715218919573485,3205,5449.0,numeric__hour,hour,2.0,11.5,<=,left,418.0
+train_slight,2021010287148,9,418,1.5382265375346469,786,1440.0,numeric__hour,hour,2.0,5.5,<=,left,419.0
+train_slight,2021010287148,10,419,1.504315267652987,685,1225.0,,,,,,,
+train_serious,2021010287155,0,0,1.4317767001575359,311349,511831.0,numeric__speed_limit,speed_limit,30.0,35.0,<=,left,1.0
+train_serious,2021010287155,1,1,1.3016695390301694,216565,327555.0,numeric__number_of_vehicles,number_of_vehicles,1.0,1.5,<=,left,2.0
+train_serious,2021010287155,2,2,1.416942493871947,64119,113587.0,categorical__light_Daylight,light,0.0,0.5,<=,left,3.0
+train_serious,2021010287155,3,3,1.4787082424296627,19799,39001.0,numeric__hour,hour,4.0,4.5,<=,left,4.0
+train_serious,2021010287155,4,4,1.5402194574233816,4019,8885.0,categorical__road_type_Unknown,road_type,0.0,0.5,<=,left,5.0
+train_serious,2021010287155,5,5,1.5405123247718908,3940,8772.0,categorical__road_type_Roundabout,road_type,0.0,0.5,<=,left,6.0
+train_serious,2021010287155,6,6,1.5423368729093574,3722,8382.0,categorical__road_type_Dual carriageway,road_type,0.0,0.5,<=,left,7.0
+train_serious,2021010287155,7,7,1.5360262679098848,3343,7437.0,numeric__speed_limit,speed_limit,30.0,25.0,>,right,13.0
+train_serious,2021010287155,8,13,1.5405647817354367,2615,5913.0,categorical__road_type_Slip road,road_type,0.0,0.5,<=,left,14.0
+train_serious,2021010287155,9,14,1.542963335185321,2589,5857.0,numeric__hour,hour,4.0,0.5,>,right,16.0
+train_serious,2021010287155,10,16,1.537205217175334,1743,3833.0,,,,,,,
+train_fatal,2021010287341,0,0,1.4317767001575359,311349,511831.0,numeric__speed_limit,speed_limit,20.0,35.0,<=,left,1.0
+train_fatal,2021010287341,1,1,1.3016695390301694,216565,327555.0,numeric__number_of_vehicles,number_of_vehicles,1.0,1.5,<=,left,2.0
+train_fatal,2021010287341,2,2,1.416942493871947,64119,113587.0,categorical__light_Daylight,light,0.0,0.5,<=,left,3.0
+train_fatal,2021010287341,3,3,1.4787082424296627,19799,39001.0,numeric__hour,hour,3.0,4.5,<=,left,4.0
+train_fatal,2021010287341,4,4,1.5402194574233816,4019,8885.0,categorical__road_type_Unknown,road_type,0.0,0.5,<=,left,5.0
+train_fatal,2021010287341,5,5,1.5405123247718908,3940,8772.0,categorical__road_type_Roundabout,road_type,0.0,0.5,<=,left,6.0
+train_fatal,2021010287341,6,6,1.5423368729093574,3722,8382.0,categorical__road_type_Dual carriageway,road_type,1.0,0.5,>,right,18.0
+train_fatal,2021010287341,7,18,1.5593899735855945,379,945.0,numeric__speed_limit,speed_limit,20.0,25.0,<=,left,19.0
+train_fatal,2021010287341,8,19,1.4871154230447758,83,163.0,numeric__hour,hour,3.0,1.5,>,right,21.0
+train_fatal,2021010287341,9,21,1.5707113784408682,34,82.0,,,,,,,

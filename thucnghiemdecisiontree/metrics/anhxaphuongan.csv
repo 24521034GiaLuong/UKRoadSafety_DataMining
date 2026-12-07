@@ -1,0 +1,104 @@
+﻿variant_id,encoded_index,encoded_feature,original_feature
+thuoc13,0,numeric__month,month
+thuoc13,1,numeric__hour,hour
+thuoc13,2,numeric__speed_limit,speed_limit
+thuoc13,3,numeric__number_of_vehicles,number_of_vehicles
+thuoc13,4,categorical__day_of_week_Friday,day_of_week
+thuoc13,5,categorical__day_of_week_Monday,day_of_week
+thuoc13,6,categorical__day_of_week_Saturday,day_of_week
+thuoc13,7,categorical__day_of_week_Sunday,day_of_week
+thuoc13,8,categorical__day_of_week_Thursday,day_of_week
+thuoc13,9,categorical__day_of_week_Tuesday,day_of_week
+thuoc13,10,categorical__day_of_week_Wednesday,day_of_week
+thuoc13,11,categorical__season_Autumn,season
+thuoc13,12,categorical__season_Spring,season
+thuoc13,13,categorical__season_Summer,season
+thuoc13,14,categorical__season_Winter,season
+thuoc13,15,categorical__urban_rural_Rural,urban_rural
+thuoc13,16,categorical__urban_rural_Unallocated,urban_rural
+thuoc13,17,categorical__urban_rural_Unknown,urban_rural
+thuoc13,18,categorical__urban_rural_Urban,urban_rural
+thuoc13,19,categorical__road_type_Dual carriageway,road_type
+thuoc13,20,categorical__road_type_One way street,road_type
+thuoc13,21,categorical__road_type_Roundabout,road_type
+thuoc13,22,categorical__road_type_Single carriageway,road_type
+thuoc13,23,categorical__road_type_Slip road,road_type
+thuoc13,24,categorical__road_type_Unknown,road_type
+thuoc13,25,categorical__weather_Fine + high winds,weather
+thuoc13,26,categorical__weather_Fine no high winds,weather
+thuoc13,27,categorical__weather_Fog or mist,weather
+thuoc13,28,categorical__weather_Other,weather
+thuoc13,29,categorical__weather_Raining + high winds,weather
+thuoc13,30,categorical__weather_Raining no high winds,weather
+thuoc13,31,categorical__weather_Snowing + high winds,weather
+thuoc13,32,categorical__weather_Snowing no high winds,weather
+thuoc13,33,categorical__weather_Unknown,weather
+thuoc13,34,categorical__surface_Dry,surface
+thuoc13,35,categorical__surface_Flood 3cm+,surface
+thuoc13,36,categorical__surface_Frost or ice,surface
+thuoc13,37,categorical__surface_Snow,surface
+thuoc13,38,categorical__surface_Unknown,surface
+thuoc13,39,categorical__surface_Wet or damp,surface
+thuoc13,40,categorical__light_Darkness - lighting unknown,light
+thuoc13,41,categorical__light_Darkness - lights lit,light
+thuoc13,42,categorical__light_Darkness - lights unlit,light
+thuoc13,43,categorical__light_Darkness - no lighting,light
+thuoc13,44,categorical__light_Daylight,light
+thuoc13,45,categorical__light_Unknown,light
+thuoc13,46,binary__is_weekend,is_weekend
+thuoc13,47,binary__is_rush_hour,is_rush_hour
+thuoc10,0,numeric__month,month
+thuoc10,1,numeric__hour,hour
+thuoc10,2,numeric__speed_limit,speed_limit
+thuoc10,3,numeric__number_of_vehicles,number_of_vehicles
+thuoc10,4,categorical__day_of_week_Friday,day_of_week
+thuoc10,5,categorical__day_of_week_Monday,day_of_week
+thuoc10,6,categorical__day_of_week_Saturday,day_of_week
+thuoc10,7,categorical__day_of_week_Sunday,day_of_week
+thuoc10,8,categorical__day_of_week_Thursday,day_of_week
+thuoc10,9,categorical__day_of_week_Tuesday,day_of_week
+thuoc10,10,categorical__day_of_week_Wednesday,day_of_week
+thuoc10,11,categorical__season_Autumn,season
+thuoc10,12,categorical__season_Spring,season
+thuoc10,13,categorical__season_Summer,season
+thuoc10,14,categorical__season_Winter,season
+thuoc10,15,categorical__urban_rural_Rural,urban_rural
+thuoc10,16,categorical__urban_rural_Unallocated,urban_rural
+thuoc10,17,categorical__urban_rural_Unknown,urban_rural
+thuoc10,18,categorical__urban_rural_Urban,urban_rural
+thuoc10,19,categorical__road_type_Dual carriageway,road_type
+thuoc10,20,categorical__road_type_One way street,road_type
+thuoc10,21,categorical__road_type_Roundabout,road_type
+thuoc10,22,categorical__road_type_Single carriageway,road_type
+thuoc10,23,categorical__road_type_Slip road,road_type
+thuoc10,24,categorical__road_type_Unknown,road_type
+thuoc10,25,categorical__weather_Fine + high winds,weather
+thuoc10,26,categorical__weather_Fine no high winds,weather
+thuoc10,27,categorical__weather_Fog or mist,weather
+thuoc10,28,categorical__weather_Other,weather
+thuoc10,29,categorical__weather_Raining + high winds,weather
+thuoc10,30,categorical__weather_Raining no high winds,weather
+thuoc10,31,categorical__weather_Snowing + high winds,weather
+thuoc10,32,categorical__weather_Snowing no high winds,weather
+thuoc10,33,categorical__weather_Unknown,weather
+thuoc10,34,categorical__light_Darkness - lighting unknown,light
+thuoc10,35,categorical__light_Darkness - lights lit,light
+thuoc10,36,categorical__light_Darkness - lights unlit,light
+thuoc10,37,categorical__light_Darkness - no lighting,light
+thuoc10,38,categorical__light_Daylight,light
+thuoc10,39,categorical__light_Unknown,light
+thuoc5,0,numeric__hour,hour
+thuoc5,1,numeric__speed_limit,speed_limit
+thuoc5,2,numeric__number_of_vehicles,number_of_vehicles
+thuoc5,3,categorical__road_type_Dual carriageway,road_type
+thuoc5,4,categorical__road_type_One way street,road_type
+thuoc5,5,categorical__road_type_Roundabout,road_type
+thuoc5,6,categorical__road_type_Single carriageway,road_type
+thuoc5,7,categorical__road_type_Slip road,road_type
+thuoc5,8,categorical__road_type_Unknown,road_type
+thuoc5,9,categorical__light_Darkness - lighting unknown,light
+thuoc5,10,categorical__light_Darkness - lights lit,light
+thuoc5,11,categorical__light_Darkness - lights unlit,light
+thuoc5,12,categorical__light_Darkness - no lighting,light
+thuoc5,13,categorical__light_Daylight,light
+thuoc5,14,categorical__light_Unknown,light

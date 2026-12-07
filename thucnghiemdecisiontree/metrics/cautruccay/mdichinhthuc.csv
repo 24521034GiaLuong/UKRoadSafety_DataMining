@@ -1,0 +1,21 @@
+﻿level,rank,encoded_feature,original_feature,importance,split_count
+encoded,1,numeric__speed_limit,speed_limit,0.39449687108734416,56
+encoded,2,numeric__number_of_vehicles,number_of_vehicles,0.2564706984778991,50
+encoded,3,numeric__hour,hour,0.1441219042033616,329
+encoded,4,categorical__road_type_Single carriageway,road_type,0.04743114187004798,13
+encoded,5,categorical__light_Daylight,light,0.045023240214198706,18
+encoded,6,categorical__road_type_Unknown,road_type,0.03283479197568159,11
+encoded,7,categorical__light_Darkness - no lighting,light,0.030517591494112473,12
+encoded,8,categorical__road_type_Roundabout,road_type,0.015761376100515808,16
+encoded,9,categorical__road_type_Dual carriageway,road_type,0.01218346711180956,20
+encoded,10,categorical__light_Darkness - lights lit,light,0.007463187567667662,19
+encoded,11,categorical__road_type_One way street,road_type,0.006166844462982335,18
+encoded,12,categorical__light_Darkness - lighting unknown,light,0.005141022647204594,12
+encoded,13,categorical__road_type_Slip road,road_type,0.00197199657791152,7
+encoded,14,categorical__light_Darkness - lights unlit,light,0.00041586620926302,1
+encoded,15,categorical__light_Unknown,light,0.0,0
+original,1,,speed_limit,0.39449687108734416,56
+original,2,,number_of_vehicles,0.2564706984778991,50
+original,3,,hour,0.1441219042033616,329
+original,4,,road_type,0.1163496180989488,85
+original,5,,light,0.08856090813244645,62

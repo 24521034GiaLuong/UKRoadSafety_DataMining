@@ -1,0 +1,890 @@
+{
+  "scope": "Step 14; read-only audit of existing artifacts, integrated notebook and handoff documentation",
+  "excludes": [
+    "baocaobangiao.md",
+    "danhmucbangiao.json",
+    "__pycache__"
+  ],
+  "existing_files_compared": 194,
+  "modified_existing": [
+    "notebooks/decision_tree.ipynb"
+  ],
+  "model_sha256": "d3b8013aec458e59d76dad039bd2c0e8ea29bedb92c2af24bdf8f24eb94c8ef3",
+  "experiment_rows": 126,
+  "variant_rows": {
+    "thuoc13": 42,
+    "thuoc10": 42,
+    "thuoc5": 42
+  },
+  "checkpoint_rows": 126,
+  "prediction_tests": {
+    "passed": 24,
+    "test_inference": false
+  },
+  "run_all": [
+    {
+      "mode": "root",
+      "elapsed_seconds": 13.76715649999096,
+      "markdown_cells": 14,
+      "code_cells": 23,
+      "tables": 55,
+      "images": 19
+    },
+    {
+      "mode": "notebook",
+      "elapsed_seconds": 11.072119399992516,
+      "markdown_cells": 14,
+      "code_cells": 23,
+      "tables": 55,
+      "images": 19
+    }
+  ],
+  "group_totals": {
+    "Du lieu processed": {
+      "files": 3,
+      "bytes": 70100867
+    },
+    "Sao luu Notebook": {
+      "files": 1,
+      "bytes": 2085746
+    },
+    "Notebook": {
+      "files": 2,
+      "bytes": 19150784
+    },
+    "Bieu do": {
+      "files": 29,
+      "bytes": 10410326
+    },
+    "Tai lieu": {
+      "files": 3,
+      "bytes": 46512
+    },
+    "Ket qua thuc nghiem": {
+      "files": 27,
+      "bytes": 699195
+    },
+    "Metadata va thiet ke": {
+      "files": 6,
+      "bytes": 125300
+    },
+    "CSV du doan": {
+      "files": 3,
+      "bytes": 50534158
+    },
+    "Checkpoint": {
+      "files": 1,
+      "bytes": 161651
+    },
+    "Model chinh thuc": {
+      "files": 1,
+      "bytes": 43592
+    },
+    "Cay tham do": {
+      "files": 1,
+      "bytes": 59978
+    },
+    "Ba pipeline tot nhat": {
+      "files": 3,
+      "bytes": 132728
+    },
+    "Ma nguon": {
+      "files": 8,
+      "bytes": 157486
+    }
+  },
+  "files": [
+    {
+      "path": "data/processed/huanluyen.csv",
+      "group": "Du lieu processed",
+      "bytes": 42464930,
+      "sha256": "afe45f0254816881b79f1fb0e0e5ceebd10e243407c1c405e7cdb6300a05993d",
+      "tracked": false,
+      "ignored": true,
+      "ignore_rule": ".gitignore:7:/data/**\tdata/processed/huanluyen.csv"
+    },
+    {
+      "path": "data/processed/kiemdinh.csv",
+      "group": "Du lieu processed",
+      "bytes": 13794015,
+      "sha256": "d764db8440b240148b28d90a9dc9546d4591bf221602f192e3f3af53794aea71",
+      "tracked": false,
+      "ignored": true,
+      "ignore_rule": ".gitignore:7:/data/**\tdata/processed/kiemdinh.csv"
+    },
+    {
+      "path": "data/processed/kiemtra.csv",
+      "group": "Du lieu processed",
+      "bytes": 13841922,
+      "sha256": "7c7abcf69b0341a28fe7f4202a96ff24cbef1f7b38befcad24fa0c30f3853bbd",
+      "tracked": false,
+      "ignored": true,
+      "ignore_rule": ".gitignore:7:/data/**\tdata/processed/kiemtra.csv"
+    },
+    {
+      "path": "notebooks/.ipynb_checkpoints/decisiontreetruocbuoc14.ipynb",
+      "group": "Sao luu Notebook",
+      "bytes": 2085746,
+      "sha256": "367788c110958904e6772af52a0fee947427a9538b2aca844fdac2f5fc70c887",
+      "tracked": false,
+      "ignored": true,
+      "ignore_rule": ".gitignore:5:.ipynb_checkpoints/\tnotebooks/.ipynb_checkpoints/decisiontreetruocbuoc14.ipynb"
+    },
+    {
+      "path": "notebooks/decision_tree.ipynb",
+      "group": "Notebook",
+      "bytes": 9575540,
+      "sha256": "88a62430e2e5d75cc5227a30c2563e18a14068b1b11a9239239f84f2ede2da9c",
+      "tracked": true,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/accuracycot.png",
+      "group": "Bieu do",
+      "bytes": 169470,
+      "sha256": "eb4999066ffdf60da65b7a7f6e183d976ab2897aca45db005f1be01f0a97891c",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/accuracyduong.png",
+      "group": "Bieu do",
+      "bytes": 94805,
+      "sha256": "be462603317eb5ee751d7b965e629587efd67ccf8bf5d11042356923ed8f408b",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/cayquyetdinh.png",
+      "group": "Bieu do",
+      "bytes": 1196519,
+      "sha256": "5aed7c34e5336d323a131cbb96026a23e33a47d5cfc03ad439c6a0d9a439d333",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/chisotheolop.png",
+      "group": "Bieu do",
+      "bytes": 202906,
+      "sha256": "76d6a00869c8433f269212cd0003afd2f2651638873b242d3c770abd9bf41725",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/danhsachbieudo.md",
+      "group": "Tai lieu",
+      "bytes": 34616,
+      "sha256": "e3b0cee419f7dd8ed3e62c13672c3093835086e300c99a02a049b26b2f94cab7",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/duongdifatal.png",
+      "group": "Bieu do",
+      "bytes": 450913,
+      "sha256": "aebf2165766e5cd8fee011ba1aac631094c48c9d03a9acdb437bf9a18708200c",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/duongdiserious.png",
+      "group": "Bieu do",
+      "bytes": 474859,
+      "sha256": "f5541a40d110f3ec3ef425850d68b352ed3804a024fb8975241b2f63229b9973",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/duongdislight.png",
+      "group": "Bieu do",
+      "bytes": 471482,
+      "sha256": "4311d07ddc1d7fb56d96d219331983cdcc3c36a7d535234c8b0800d99ebc619a",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/hoanvitheolop.png",
+      "group": "Bieu do",
+      "bytes": 346983,
+      "sha256": "5c9be564d25445c74640a546273af26f8eea1b567e1fe9cf8c6833e0f04356a0",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/informationgain.png",
+      "group": "Bieu do",
+      "bytes": 478939,
+      "sha256": "ce56e4c3bea8deec280a15da0c0a5f59a12ade37a21db135a152b73c7936b00e",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/loaiduongvaanhsang.png",
+      "group": "Bieu do",
+      "bytes": 437242,
+      "sha256": "ee660905173e7c4698068af6164f6aa3b03800fc9384057fb54fb5830ef5de9b",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/matrannhamlantest.png",
+      "group": "Bieu do",
+      "bytes": 191905,
+      "sha256": "c3fbf25f9c95af6f2f909854fe75ed28b9afdde42f755179b699ee26215fd45c",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/matrannhamlantrainvalidation.png",
+      "group": "Bieu do",
+      "bytes": 342166,
+      "sha256": "2e19a393691095c1fe418cc685f3548dfdb7bfc10d837e8dc3f6a0d87a01edd9",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/mdichinhthuc.png",
+      "group": "Bieu do",
+      "bytes": 331235,
+      "sha256": "6de0459a6073260d7b5da0a2966436d1db43c60251800e5d9d604c4b48a5e742",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/nutgoc.png",
+      "group": "Bieu do",
+      "bytes": 354046,
+      "sha256": "8b96e79a9b1563788fb3383615ba5685ce0bc8260361e40a7d142b64aac479d2",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/phanbonhanvanam.png",
+      "group": "Bieu do",
+      "bytes": 173090,
+      "sha256": "a634164c46de893edd8447f42e67ab01ae2163e7e023206a1af99a2fca28274c",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/phanbonut.png",
+      "group": "Bieu do",
+      "bytes": 200625,
+      "sha256": "89831b9f1b1096c89073d58b215df21a1590b1aac192d9ff048e262eb5c38641",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/phanbothoigian.png",
+      "group": "Bieu do",
+      "bytes": 437756,
+      "sha256": "96526c6c4ab65b779950e65fc99026cca9c5f2de34034ebbf5455b6a52e8c667",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/phantichfatal.png",
+      "group": "Bieu do",
+      "bytes": 257627,
+      "sha256": "25570ebaa1e02647e93ac5d65332491b1a473eeb4dd420e4f4411ea081e6f2a9",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/solanchia.png",
+      "group": "Bieu do",
+      "bytes": 114819,
+      "sha256": "067323b0dce179649eb3a694ec9b2674b7637ed133b13ae418335d3703adc3a6",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/sosanhcauhinh.png",
+      "group": "Bieu do",
+      "bytes": 407213,
+      "sha256": "5d6b7e6adca0280b84fa02f43e18fc19bfb00f7e1c02c17226a6c49d68360b5c",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/sosanhphuongan.png",
+      "group": "Bieu do",
+      "bytes": 247086,
+      "sha256": "14dc50a6d089b44325524f95f246df5e8aa146880f0196c5a87844fe4a0906ec",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/thoitietvabemat.png",
+      "group": "Bieu do",
+      "bytes": 451136,
+      "sha256": "65d8cf310b30fb4ed1756a72f3adad2012d5aeae13f58ded5cfe19d331a66d64",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/thuctevadudoan.png",
+      "group": "Bieu do",
+      "bytes": 142002,
+      "sha256": "7b5831ba9d90212a16eda22c2ef6888b94853062cecb63f2c17a14d34be015a2",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/thuctevadudoantheothang.png",
+      "group": "Bieu do",
+      "bytes": 294013,
+      "sha256": "8f4818a51f83c6018d39845dab4b6ae215a38222b62dea5827ea1e8df372b936",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/tocdophuongtien.png",
+      "group": "Bieu do",
+      "bytes": 337489,
+      "sha256": "4a82d1785114c16e0873fe76b063b6e5bb4f37fcf61960ee0740ca05ba61d447",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/top10cauhinh.png",
+      "group": "Bieu do",
+      "bytes": 215486,
+      "sha256": "a9e2a7508e7d6d3bb5565e858685635b37af16b64ff6cd6dcb21eb53880565d8",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/baocao/trongsolop.png",
+      "group": "Bieu do",
+      "bytes": 876198,
+      "sha256": "2a1701d5c5703a4e831a5d60d9cd97fbb600b4061cd03377dbdc9451df401a66",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/hoanvitheolop.png",
+      "group": "Bieu do",
+      "bytes": 344239,
+      "sha256": "a4c455331f2fdab74c7d0eaf14981cd662b5b4b95e1ea56fcf600c35bc39670f",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/figures/mdithuoctinh.png",
+      "group": "Bieu do",
+      "bytes": 368077,
+      "sha256": "9b9b245d862fd7c68b4548d1ea79a4b50f64008fa3afa584eed2deeae31574f2",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/anhxaphuongan.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 5593,
+      "sha256": "c2c369e4c207c6e041579c470eac6ce5da0fc07b806f23ec6d04cc9b7c2ef502",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/cautruccay/danhsachnut.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 275925,
+      "sha256": "342514e5ea2b685bfddcc2110163019296871a047aa69ac0c2f746ea9c88da94",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/cautruccay/duongdidudoan.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 3926,
+      "sha256": "db348d1cd8d3daf0d92ed297336850f4a89395f8e7e64b92676a559ccb2dc120",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/cautruccay/mdichinhthuc.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 1444,
+      "sha256": "5a07be7c20fdbc6ab6aac7dca9ac4e284deb4264aacf6bd008ee55996fc55918",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/cautruccay/phanbonutladepth.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 292,
+      "sha256": "a4c52dff76c8f84a21a94159c8496111a5972d227de8873c12cc362579a7fc2d",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/cautruccay/phantichnutcon.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 34675,
+      "sha256": "a9d20a0c4a2ca0055886c2fb82c3f44b071c8cc1b7edaf65b5550ca4c846c2ca",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/cautruccay/thongtincay.json",
+      "group": "Metadata va thiet ke",
+      "bytes": 39391,
+      "sha256": "4acb3bc6b9481f8dbcc3855a3377f07a2d3692985b5e20631123e098aae49182",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/cautruccay/tonghopungvien.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 5621,
+      "sha256": "dc97f47490956683881b0496b55e28704275c8a16d7d0fd705ec6ad3bfafd456",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/cautruccay/ungviennutgoc.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 19264,
+      "sha256": "50ac3e95d8f1c3320cdf84869e51102a13ca00b43c8686825f3886f98b3b12d9",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/chenhlechchiso.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 1587,
+      "sha256": "0d8099a6ba422ec109cf0d02ee4cf279e30a2a5e8ee72abf5be447fed4009e59",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/chisotheolop.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 1030,
+      "sha256": "5f375bc745eed4ff0b8ac80dc935ff609ce3c20bc6532414d992ee8f724eeff5",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/dudoantest.csv",
+      "group": "CSV du doan",
+      "bytes": 9999088,
+      "sha256": "e7d8d71bfbbf4501a648a68cf98b532e59b65d1355ca49167f2e72f4a365989f",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/dudoantrain.csv",
+      "group": "CSV du doan",
+      "bytes": 30607158,
+      "sha256": "aaff0e0aeee14e39bf07c4afa689e43f2dc90b7bcd86f2979be085f522e53892",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/dudoanvalidation.csv",
+      "group": "CSV du doan",
+      "bytes": 9927912,
+      "sha256": "db4e1bb6c4006f74d14e01a56e305582ddb8f1619ace4d3679eadb02851582fa",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/matrannhamlan.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 323,
+      "sha256": "433191b4934e026f4167b1e28a337aa59eb7e4951f8691c30164227b2153ee5f",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/matrannhamlanchuanhoa.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 709,
+      "sha256": "3ce62a0e26015a9400aca1260213e5373056c2e1cf99041bcfc4a7dc609399a9",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/phantichfatal.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 519,
+      "sha256": "d5f8ab674edde5730a0992de3402de081c43864262b1d7d0c5c7eac7e850215b",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/thongtindanhgia.json",
+      "group": "Metadata va thiet ke",
+      "bytes": 9281,
+      "sha256": "da7688490221f091c6972599d487fdbc88ecf91b13818d202933a43b5fb3d6b0",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/thuctevadudoan.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 327,
+      "sha256": "b99128f7eb7ab9cd89792613e70b0b36e9688a1b01cb3c938d387752420e47b8",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/thuctevadudoantheothang.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 2621,
+      "sha256": "855963294b57c049398c3e130515f4ea7e15772dac4bb75f8495356d416c77d2",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/danhgia/tonghopchiso.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 557,
+      "sha256": "2e87b4f4aa7a1adc06ddf2a5b00df20e1a5d5c90e93ce824d33fde1ff75930a1",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/hoanvitonghop.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 3584,
+      "sha256": "2e14d5e48544eb75a322d9f8d3ebe6419f0ad40b78113aaa66a3ff613dc6d695",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/hoanvitunglan.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 57057,
+      "sha256": "49bb0e337d4f0e876fb8286aeca560969da58a13acc3123561ba69b0b430e147",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/ketquathucnghiem.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 117628,
+      "sha256": "3bd1d29afe24627a48b80cf4cdbc58c93c214fd8e0e9b783adbcd6c53f56c881",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/sosanhphuongan.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 3704,
+      "sha256": "6aef3d7a6f1b29219db48c87fd05ca62b92b018fb31f5021374cc174aea564fd",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/thongtinthucnghiem.json",
+      "group": "Metadata va thiet ke",
+      "bytes": 32030,
+      "sha256": "99d5fdb8c020028198a4c1cdf63ebe42cad2eec554a8d7696d1916077357ddbd",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/tientrinh.joblib",
+      "group": "Checkpoint",
+      "bytes": 161651,
+      "sha256": "a21aab8c75a1961a035a67ec1eac3e7a608f5f23f5bea2b43d5d732c656e075e",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/top10thuoc10.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 10480,
+      "sha256": "b30f12136233014b30d548d947299df98b78f30877a63e0a2327058a9498b5c4",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/top10thuoc13.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 10936,
+      "sha256": "3cd67322f25b6373724c74ce78dbbb32094b9a3c90f731de1b571917118a72a8",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/top10thuoc5.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 9764,
+      "sha256": "3c26c77b75c459b865229179efdcb188c341d86ed721d9bdd1a529143507df8c",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/top10tongthe.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 9994,
+      "sha256": "942639f217d02f191ea4d852e97cde46165fd81627fcf73977b377f7e6cefb07",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/huanluyen/xephangcauhinh.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 118029,
+      "sha256": "8f10a0a32ab0cb8077872c36bb4c53e82097ff4e6b81c041806b5b254571083a",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/kehoachthucnghiem.json",
+      "group": "Metadata va thiet ke",
+      "bytes": 27165,
+      "sha256": "90cf0eeff00ba549381ad7d216ed23c64ffaee923acbf0edfa47a5e91c32a07a",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/mdimahoa.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 3129,
+      "sha256": "c5115fc37008f3e1fa8351d9e48cd3512a2c6124bfb5773c5277c4d024590e8e",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/mdithuoctinh.csv",
+      "group": "Ket qua thuc nghiem",
+      "bytes": 477,
+      "sha256": "335fb16f2b49605876aee9238f3e4854f6af5cdc9d18fdc0cc26b199374bb769",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/metrics/thongtinthamdo.json",
+      "group": "Metadata va thiet ke",
+      "bytes": 3630,
+      "sha256": "cc2b00902cd592441fdfca2ec59e8f088745b24fdc9f34c1815e72194609b4c7",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/models/cayquyetdinh.joblib",
+      "group": "Model chinh thuc",
+      "bytes": 43592,
+      "sha256": "d3b8013aec458e59d76dad039bd2c0e8ea29bedb92c2af24bdf8f24eb94c8ef3",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/models/cayquyetdinh.json",
+      "group": "Metadata va thiet ke",
+      "bytes": 13803,
+      "sha256": "b08c40512edf5551c24ce99dd4ae3da6507ff11a5d7b10c815007d901911ed2d",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/models/caythamdo.joblib",
+      "group": "Cay tham do",
+      "bytes": 59978,
+      "sha256": "bcb3926fd7131427ee00f518ff4ac1fdd10e7bfc8ae14f80ec62ee50fa26e44d",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/models/huanluyen/caythuoc10.joblib",
+      "group": "Ba pipeline tot nhat",
+      "bytes": 44837,
+      "sha256": "41d93087422f0605dd9a2feca92aee5a0c26f63d4c894978ae3f6e1cc6402857",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/models/huanluyen/caythuoc13.joblib",
+      "group": "Ba pipeline tot nhat",
+      "bytes": 44299,
+      "sha256": "b908bbeb482bbeeca1cd51afed63a6ca624558291cbefdf494d5617abeec5186",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/models/huanluyen/caythuoc5.joblib",
+      "group": "Ba pipeline tot nhat",
+      "bytes": 43592,
+      "sha256": "d3b8013aec458e59d76dad039bd2c0e8ea29bedb92c2af24bdf8f24eb94c8ef3",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/notebooks/decision_tree.ipynb",
+      "group": "Notebook",
+      "bytes": 9575244,
+      "sha256": "1ead2ec0b7258b5e5dae54f14d1d6fe4d6d2ffac5ec1ef09ecbf85ca2a56c8cc",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/README.md",
+      "group": "Tai lieu",
+      "bytes": 11553,
+      "sha256": "e7f5ef8c45a31a62e15a3b22c1af3dad2c0052b58c25efb4224c6632c2cef66f",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/src/danhgia.py",
+      "group": "Ma nguon",
+      "bytes": 17181,
+      "sha256": "70b3101e12034836b18ddeef8bb598aa376b871600e58f13c470b6f82ed7ca7e",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/src/dudoan.py",
+      "group": "Ma nguon",
+      "bytes": 20690,
+      "sha256": "58fbaea65aa3fda8895b84ebf7c3f90a9ae4c4cf294a23b97bb040fa2d2cf0d8",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/src/huanluyen.py",
+      "group": "Ma nguon",
+      "bytes": 14714,
+      "sha256": "1b33dcadb395ddf12609ecec057dcd37ad779c50603ccd9ee0016378673f9b74",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/src/phantichcay.py",
+      "group": "Ma nguon",
+      "bytes": 29804,
+      "sha256": "8a4bcfb61d6a8010e18bb31b4b54e31377cfcc018ab6b95051c6153ef20e9de5",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/src/phantichthuoctinh.py",
+      "group": "Ma nguon",
+      "bytes": 12640,
+      "sha256": "2ef23de7a9692c89eb5e3233a11cc14d2cb60ecdee9c3cca6ac82adf46aedf49",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/src/thietkethucnghiem.py",
+      "group": "Ma nguon",
+      "bytes": 6787,
+      "sha256": "522d30bde6bad7b7aa6ff8d88b84ce6dc4afc5767a3d72a0a354d6c070a703e7",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/src/tienxuly.py",
+      "group": "Ma nguon",
+      "bytes": 6122,
+      "sha256": "25275d41f63a0427a1485a4032cabd70f9823f2a1413959ced8adbacf9da485f",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/src/trucquanhoa.py",
+      "group": "Ma nguon",
+      "bytes": 49548,
+      "sha256": "f76e83e6a5c72b5213cbb910c55c78c00645ccfa542bd97a2b8ce613fce03244",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    },
+    {
+      "path": "thucnghiemdecisiontree/thuvien.txt",
+      "group": "Tai lieu",
+      "bytes": 343,
+      "sha256": "d84a7a967f4ce93d67657764f16cda122f2ac17ee18eb032e6928f90306cd182",
+      "tracked": false,
+      "ignored": false,
+      "ignore_rule": null
+    }
+  ]
+}

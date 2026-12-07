@@ -1,0 +1,23 @@
+{
+  "macro_f1_reference": "best validation Macro F1",
+  "maximum_macro_f1_drop": 0.02,
+  "fatal_candidate_floor": 0.373150821914278,
+  "fatal_candidate_ranking": [
+    "fatal_f1",
+    "fatal_recall",
+    "macro_f1",
+    "fatal_precision"
+  ],
+  "fatal_thresholds": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+  ],
+  "test_used_for_selection": false,
+  "best_macro_candidate": "gini_d10_custom_slight1_serious3_fatal15",
+  "fatal_candidate": "gini_d10_custom_slight1_serious2_fatal5",
+  "fatal_threshold": 0.2
+}

@@ -1,0 +1,256 @@
+{
+  "completed": true,
+  "step": 9,
+  "created_utc": "2026-12-07T06:14:53.566085+00:00",
+  "elapsed_seconds": 29.55179249998764,
+  "model_path": "thucnghiemdecisiontree/models/cayquyetdinh.joblib",
+  "model_sha256_before": "d3b8013aec458e59d76dad039bd2c0e8ea29bedb92c2af24bdf8f24eb94c8ef3",
+  "model_sha256_after": "d3b8013aec458e59d76dad039bd2c0e8ea29bedb92c2af24bdf8f24eb94c8ef3",
+  "metadata_sha256": "b08c40512edf5551c24ce99dd4ae3da6507ff11a5d7b10c815007d901911ed2d",
+  "official_variant": "thuoc5",
+  "candidate_id": "C13",
+  "original_features": [
+    "speed_limit",
+    "number_of_vehicles",
+    "hour",
+    "road_type",
+    "light"
+  ],
+  "encoded_features": [
+    "numeric__hour",
+    "numeric__speed_limit",
+    "numeric__number_of_vehicles",
+    "categorical__road_type_Dual carriageway",
+    "categorical__road_type_One way street",
+    "categorical__road_type_Roundabout",
+    "categorical__road_type_Single carriageway",
+    "categorical__road_type_Slip road",
+    "categorical__road_type_Unknown",
+    "categorical__light_Darkness - lighting unknown",
+    "categorical__light_Darkness - lights lit",
+    "categorical__light_Darkness - lights unlit",
+    "categorical__light_Darkness - no lighting",
+    "categorical__light_Daylight",
+    "categorical__light_Unknown"
+  ],
+  "feature_mapping": [
+    {
+      "encoded_feature": "numeric__hour",
+      "original_feature": "hour"
+    },
+    {
+      "encoded_feature": "numeric__speed_limit",
+      "original_feature": "speed_limit"
+    },
+    {
+      "encoded_feature": "numeric__number_of_vehicles",
+      "original_feature": "number_of_vehicles"
+    },
+    {
+      "encoded_feature": "categorical__road_type_Dual carriageway",
+      "original_feature": "road_type"
+    },
+    {
+      "encoded_feature": "categorical__road_type_One way street",
+      "original_feature": "road_type"
+    },
+    {
+      "encoded_feature": "categorical__road_type_Roundabout",
+      "original_feature": "road_type"
+    },
+    {
+      "encoded_feature": "categorical__road_type_Single carriageway",
+      "original_feature": "road_type"
+    },
+    {
+      "encoded_feature": "categorical__road_type_Slip road",
+      "original_feature": "road_type"
+    },
+    {
+      "encoded_feature": "categorical__road_type_Unknown",
+      "original_feature": "road_type"
+    },
+    {
+      "encoded_feature": "categorical__light_Darkness - lighting unknown",
+      "original_feature": "light"
+    },
+    {
+      "encoded_feature": "categorical__light_Darkness - lights lit",
+      "original_feature": "light"
+    },
+    {
+      "encoded_feature": "categorical__light_Darkness - lights unlit",
+      "original_feature": "light"
+    },
+    {
+      "encoded_feature": "categorical__light_Darkness - no lighting",
+      "original_feature": "light"
+    },
+    {
+      "encoded_feature": "categorical__light_Daylight",
+      "original_feature": "light"
+    },
+    {
+      "encoded_feature": "categorical__light_Unknown",
+      "original_feature": "light"
+    }
+  ],
+  "classifier_parameters": {
+    "ccp_alpha": 0.0,
+    "class_weight": {
+      "Slight": 1,
+      "Serious": 3,
+      "Fatal": 15
+    },
+    "criterion": "entropy",
+    "max_depth": 10,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 20,
+    "min_samples_split": 50,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 42,
+    "splitter": "best"
+  },
+  "report_label_order": [
+    "Slight",
+    "Serious",
+    "Fatal"
+  ],
+  "classifier_class_order": [
+    "Fatal",
+    "Serious",
+    "Slight"
+  ],
+  "probability_mapping": {
+    "Slight": 2,
+    "Serious": 1,
+    "Fatal": 0
+  },
+  "prediction_rule": "Pipeline.predict; argmax predict_proba in classifier.classes_ order; default tie rule",
+  "probabilities_calibrated": false,
+  "probability_caveat": "Xác suất từ cây sử dụng trọng số lớp, chưa hiệu chỉnh; không diễn giải như xác suất rủi ro đã hiệu chuẩn.",
+  "input_hashes": {
+    "data/processed/huanluyen.csv": "afe45f0254816881b79f1fb0e0e5ceebd10e243407c1c405e7cdb6300a05993d",
+    "data/processed/kiemdinh.csv": "d764db8440b240148b28d90a9dc9546d4591bf221602f192e3f3af53794aea71",
+    "data/processed/kiemtra.csv": "7c7abcf69b0341a28fe7f4202a96ff24cbef1f7b38befcad24fa0c30f3853bbd"
+  },
+  "checks": {
+    "train": {
+      "rows": 311349,
+      "source_shape": [
+        311349,
+        18
+      ],
+      "years": [
+        2021,
+        2023
+      ],
+      "identifiers_valid": true,
+      "source_row_alignment": true,
+      "probabilities_valid": true,
+      "prediction_matches_argmax": true,
+      "confusion_matrix_valid": true,
+      "maximum_probability_sum_error": 1.1102230246251565e-16,
+      "prediction_sha256": "0439e279e171c3fe2a20f3716693933a26e9bddcb266534091bdc12f16fc0a7d"
+    },
+    "validation": {
+      "rows": 100927,
+      "source_shape": [
+        100927,
+        18
+      ],
+      "years": [
+        2024,
+        2024
+      ],
+      "identifiers_valid": true,
+      "source_row_alignment": true,
+      "probabilities_valid": true,
+      "prediction_matches_argmax": true,
+      "confusion_matrix_valid": true,
+      "maximum_probability_sum_error": 1.1102230246251565e-16,
+      "prediction_sha256": "79a0dc910655b1e782ffa3243c3c9e5a89df6858d66e3512affe40840b3f7fef"
+    },
+    "test": {
+      "rows": 101525,
+      "source_shape": [
+        101525,
+        18
+      ],
+      "years": [
+        2025,
+        2025
+      ],
+      "identifiers_valid": true,
+      "source_row_alignment": true,
+      "probabilities_valid": true,
+      "prediction_matches_argmax": true,
+      "confusion_matrix_valid": true,
+      "maximum_probability_sum_error": 1.1102230246251565e-16,
+      "prediction_sha256": "76a29d6480e337ffd255e5f2a8e34107707670c5a6cb5865bfaf27c47b1d111a"
+    }
+  },
+  "validation_metric_differences": {
+    "accuracy": 0.0,
+    "macro_precision": 0.0,
+    "macro_recall": 0.0,
+    "macro_f1": 0.0,
+    "weighted_f1": 0.0,
+    "fatal_as_serious_count": 0.0,
+    "fatal_as_slight_count": 0.0,
+    "slight_precision": 0.0,
+    "slight_recall": 0.0,
+    "slight_f1_score": 0.0,
+    "slight_support": 0.0,
+    "serious_precision": 0.0,
+    "serious_recall": 0.0,
+    "serious_f1_score": 0.0,
+    "serious_support": 0.0,
+    "fatal_precision": 0.0,
+    "fatal_recall": 0.0,
+    "fatal_f1_score": 0.0,
+    "fatal_support": 0.0
+  },
+  "classification_report_layout": "chisotheolop.csv: Precision/Recall/F1/Support và TP/TN/FP/FN; tonghopchiso.csv: Accuracy, Macro và Weighted averages",
+  "confusion_matrix_layout": "Rows: actual_label; columns: Slight, Serious, Fatal; normalization: actual row total",
+  "count_difference_definition": "predicted_count - actual_count; difference_percent = 100*difference_count/actual_count; absolute fields use abs; undefined denominator stored as blank",
+  "temporal_interpretation": "Tổng hợp kết quả phân loại các vụ đã quan sát theo tháng năm 2025; không phải dự báo tai nạn tương lai.",
+  "test_history": "Lần đánh giá Test đầu tiên của mô hình chính thức mới theo quy trình này. Test 2025 đã từng được dùng trong các thực nghiệm cũ của dự án; không phải tập hoàn toàn chưa từng được xem xét.",
+  "versions": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "script_sha256": "70b3101e12034836b18ddeef8bb598aa376b871600e58f13c470b6f82ed7ca7e",
+  "output_hashes": {
+    "tonghopchiso.csv": "2e87b4f4aa7a1adc06ddf2a5b00df20e1a5d5c90e93ce824d33fde1ff75930a1",
+    "chisotheolop.csv": "5f375bc745eed4ff0b8ac80dc935ff609ce3c20bc6532414d992ee8f724eeff5",
+    "matrannhamlan.csv": "433191b4934e026f4167b1e28a337aa59eb7e4951f8691c30164227b2153ee5f",
+    "matrannhamlanchuanhoa.csv": "3ce62a0e26015a9400aca1260213e5373056c2e1cf99041bcfc4a7dc609399a9",
+    "chenhlechchiso.csv": "0d8099a6ba422ec109cf0d02ee4cf279e30a2a5e8ee72abf5be447fed4009e59",
+    "phantichfatal.csv": "d5f8ab674edde5730a0992de3402de081c43864262b1d7d0c5c7eac7e850215b",
+    "thuctevadudoan.csv": "b99128f7eb7ab9cd89792613e70b0b36e9688a1b01cb3c938d387752420e47b8",
+    "thuctevadudoantheothang.csv": "855963294b57c049398c3e130515f4ea7e15772dac4bb75f8495356d416c77d2",
+    "dudoantrain.csv": "aaff0e0aeee14e39bf07c4afa689e43f2dc90b7bcd86f2979be085f522e53892",
+    "dudoanvalidation.csv": "db4e1bb6c4006f74d14e01a56e305582ddb8f1619ace4d3679eadb02851582fa",
+    "dudoantest.csv": "e7d8d71bfbbf4501a648a68cf98b532e59b65d1355ca49167f2e72f4a365989f"
+  },
+  "scope": {
+    "model_refitted": false,
+    "preprocessing_refitted": false,
+    "attributes_changed": false,
+    "configuration_changed": false,
+    "fatal_threshold_changed": false,
+    "baseline": false,
+    "test_used_for_selection": false,
+    "notebook_modified": false,
+    "tree_split_analysis": false
+  }
+}

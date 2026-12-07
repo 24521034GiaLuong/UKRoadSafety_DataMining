@@ -1,0 +1,1039 @@
+{
+  "status": "design_only_no_classifier_fit",
+  "ranking_source": "thucnghiemdecisiontree\\metrics\\mdithuoctinh.csv",
+  "ranking_sha256": "335fb16f2b49605876aee9238f3e4854f6af5cdc9d18fdc0cc26b199374bb769",
+  "variant_order": [
+    "thuoc13",
+    "thuoc10",
+    "thuoc5"
+  ],
+  "variants": [
+    {
+      "variant_id": "thuoc13",
+      "features": [
+        "speed_limit",
+        "number_of_vehicles",
+        "hour",
+        "road_type",
+        "light",
+        "month",
+        "day_of_week",
+        "weather",
+        "season",
+        "urban_rural",
+        "surface",
+        "is_rush_hour",
+        "is_weekend"
+      ],
+      "n_original_features": 13,
+      "n_encoded_features": 48,
+      "required_raw_inputs": [
+        "speed_limit",
+        "number_of_vehicles",
+        "hour",
+        "road_type",
+        "light",
+        "month",
+        "day_of_week",
+        "weather",
+        "urban_rural",
+        "surface"
+      ],
+      "shapes": {
+        "train": [
+          311349,
+          48
+        ],
+        "validation": [
+          100927,
+          48
+        ],
+        "test": [
+          101525,
+          48
+        ]
+      },
+      "encoded_features": [
+        "numeric__month",
+        "numeric__hour",
+        "numeric__speed_limit",
+        "numeric__number_of_vehicles",
+        "categorical__day_of_week_Friday",
+        "categorical__day_of_week_Monday",
+        "categorical__day_of_week_Saturday",
+        "categorical__day_of_week_Sunday",
+        "categorical__day_of_week_Thursday",
+        "categorical__day_of_week_Tuesday",
+        "categorical__day_of_week_Wednesday",
+        "categorical__season_Autumn",
+        "categorical__season_Spring",
+        "categorical__season_Summer",
+        "categorical__season_Winter",
+        "categorical__urban_rural_Rural",
+        "categorical__urban_rural_Unallocated",
+        "categorical__urban_rural_Unknown",
+        "categorical__urban_rural_Urban",
+        "categorical__road_type_Dual carriageway",
+        "categorical__road_type_One way street",
+        "categorical__road_type_Roundabout",
+        "categorical__road_type_Single carriageway",
+        "categorical__road_type_Slip road",
+        "categorical__road_type_Unknown",
+        "categorical__weather_Fine + high winds",
+        "categorical__weather_Fine no high winds",
+        "categorical__weather_Fog or mist",
+        "categorical__weather_Other",
+        "categorical__weather_Raining + high winds",
+        "categorical__weather_Raining no high winds",
+        "categorical__weather_Snowing + high winds",
+        "categorical__weather_Snowing no high winds",
+        "categorical__weather_Unknown",
+        "categorical__surface_Dry",
+        "categorical__surface_Flood 3cm+",
+        "categorical__surface_Frost or ice",
+        "categorical__surface_Snow",
+        "categorical__surface_Unknown",
+        "categorical__surface_Wet or damp",
+        "categorical__light_Darkness - lighting unknown",
+        "categorical__light_Darkness - lights lit",
+        "categorical__light_Darkness - lights unlit",
+        "categorical__light_Darkness - no lighting",
+        "categorical__light_Daylight",
+        "categorical__light_Unknown",
+        "binary__is_weekend",
+        "binary__is_rush_hour"
+      ]
+    },
+    {
+      "variant_id": "thuoc10",
+      "features": [
+        "speed_limit",
+        "number_of_vehicles",
+        "hour",
+        "road_type",
+        "light",
+        "month",
+        "day_of_week",
+        "weather",
+        "season",
+        "urban_rural"
+      ],
+      "n_original_features": 10,
+      "n_encoded_features": 40,
+      "required_raw_inputs": [
+        "speed_limit",
+        "number_of_vehicles",
+        "hour",
+        "road_type",
+        "light",
+        "month",
+        "day_of_week",
+        "weather",
+        "urban_rural"
+      ],
+      "shapes": {
+        "train": [
+          311349,
+          40
+        ],
+        "validation": [
+          100927,
+          40
+        ],
+        "test": [
+          101525,
+          40
+        ]
+      },
+      "encoded_features": [
+        "numeric__month",
+        "numeric__hour",
+        "numeric__speed_limit",
+        "numeric__number_of_vehicles",
+        "categorical__day_of_week_Friday",
+        "categorical__day_of_week_Monday",
+        "categorical__day_of_week_Saturday",
+        "categorical__day_of_week_Sunday",
+        "categorical__day_of_week_Thursday",
+        "categorical__day_of_week_Tuesday",
+        "categorical__day_of_week_Wednesday",
+        "categorical__season_Autumn",
+        "categorical__season_Spring",
+        "categorical__season_Summer",
+        "categorical__season_Winter",
+        "categorical__urban_rural_Rural",
+        "categorical__urban_rural_Unallocated",
+        "categorical__urban_rural_Unknown",
+        "categorical__urban_rural_Urban",
+        "categorical__road_type_Dual carriageway",
+        "categorical__road_type_One way street",
+        "categorical__road_type_Roundabout",
+        "categorical__road_type_Single carriageway",
+        "categorical__road_type_Slip road",
+        "categorical__road_type_Unknown",
+        "categorical__weather_Fine + high winds",
+        "categorical__weather_Fine no high winds",
+        "categorical__weather_Fog or mist",
+        "categorical__weather_Other",
+        "categorical__weather_Raining + high winds",
+        "categorical__weather_Raining no high winds",
+        "categorical__weather_Snowing + high winds",
+        "categorical__weather_Snowing no high winds",
+        "categorical__weather_Unknown",
+        "categorical__light_Darkness - lighting unknown",
+        "categorical__light_Darkness - lights lit",
+        "categorical__light_Darkness - lights unlit",
+        "categorical__light_Darkness - no lighting",
+        "categorical__light_Daylight",
+        "categorical__light_Unknown"
+      ]
+    },
+    {
+      "variant_id": "thuoc5",
+      "features": [
+        "speed_limit",
+        "number_of_vehicles",
+        "hour",
+        "road_type",
+        "light"
+      ],
+      "n_original_features": 5,
+      "n_encoded_features": 15,
+      "required_raw_inputs": [
+        "speed_limit",
+        "number_of_vehicles",
+        "hour",
+        "road_type",
+        "light"
+      ],
+      "shapes": {
+        "train": [
+          311349,
+          15
+        ],
+        "validation": [
+          100927,
+          15
+        ],
+        "test": [
+          101525,
+          15
+        ]
+      },
+      "encoded_features": [
+        "numeric__hour",
+        "numeric__speed_limit",
+        "numeric__number_of_vehicles",
+        "categorical__road_type_Dual carriageway",
+        "categorical__road_type_One way street",
+        "categorical__road_type_Roundabout",
+        "categorical__road_type_Single carriageway",
+        "categorical__road_type_Slip road",
+        "categorical__road_type_Unknown",
+        "categorical__light_Darkness - lighting unknown",
+        "categorical__light_Darkness - lights lit",
+        "categorical__light_Darkness - lights unlit",
+        "categorical__light_Darkness - no lighting",
+        "categorical__light_Daylight",
+        "categorical__light_Unknown"
+      ]
+    }
+  ],
+  "configurations": [
+    {
+      "candidate_id": "C01",
+      "block": "reference",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": null,
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C02",
+      "block": "reference",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": "balanced",
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C03",
+      "block": "reference",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 1,
+          "Fatal": 3
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C04",
+      "block": "reference",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 5
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C05",
+      "block": "reference",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 10
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C06",
+      "block": "reference",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 15
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C07",
+      "block": "reference",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 20
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C08",
+      "block": "reference",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": null,
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C09",
+      "block": "reference",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": "balanced",
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C10",
+      "block": "reference",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 1,
+          "Fatal": 3
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C11",
+      "block": "reference",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 5
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C12",
+      "block": "reference",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 10
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C13",
+      "block": "reference",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 15
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C14",
+      "block": "reference",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 20
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C15",
+      "block": "reference",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": null,
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C16",
+      "block": "reference",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": "balanced",
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C17",
+      "block": "reference",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 1,
+          "Fatal": 3
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C18",
+      "block": "reference",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 5
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C19",
+      "block": "reference",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 10
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C20",
+      "block": "reference",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 15
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C21",
+      "block": "reference",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 20
+        },
+        "max_depth": 10,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C22",
+      "block": "structure",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": null,
+        "max_depth": 6,
+        "min_samples_split": 2,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C23",
+      "block": "structure",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 1,
+          "Fatal": 3
+        },
+        "max_depth": 6,
+        "min_samples_split": 2,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C24",
+      "block": "structure",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 10
+        },
+        "max_depth": 6,
+        "min_samples_split": 2,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C25",
+      "block": "structure",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": "balanced",
+        "max_depth": 15,
+        "min_samples_split": 20,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C26",
+      "block": "structure",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 5
+        },
+        "max_depth": 15,
+        "min_samples_split": 20,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C27",
+      "block": "structure",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 15
+        },
+        "max_depth": 15,
+        "min_samples_split": 20,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C28",
+      "block": "structure",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 1,
+          "Fatal": 3
+        },
+        "max_depth": 20,
+        "min_samples_split": 100,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C29",
+      "block": "structure",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 10
+        },
+        "max_depth": 20,
+        "min_samples_split": 100,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C30",
+      "block": "structure",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 20
+        },
+        "max_depth": 20,
+        "min_samples_split": 100,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C31",
+      "block": "structure",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 5
+        },
+        "max_depth": null,
+        "min_samples_split": 100,
+        "min_samples_leaf": 100,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C32",
+      "block": "structure",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 15
+        },
+        "max_depth": null,
+        "min_samples_split": 100,
+        "min_samples_leaf": 100,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C33",
+      "block": "structure",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": null,
+        "max_depth": null,
+        "min_samples_split": 100,
+        "min_samples_leaf": 100,
+        "ccp_alpha": 0.0,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C34",
+      "block": "structure",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 10
+        },
+        "max_depth": 10,
+        "min_samples_split": 20,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 1e-06,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C35",
+      "block": "structure",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 20
+        },
+        "max_depth": 10,
+        "min_samples_split": 20,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 1e-06,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C36",
+      "block": "structure",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": "balanced",
+        "max_depth": 10,
+        "min_samples_split": 20,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 1e-06,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C37",
+      "block": "structure",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 15
+        },
+        "max_depth": 15,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 1e-05,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C38",
+      "block": "structure",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": null,
+        "max_depth": 15,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 1e-05,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C39",
+      "block": "structure",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 1,
+          "Fatal": 3
+        },
+        "max_depth": 15,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "ccp_alpha": 1e-05,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C40",
+      "block": "structure",
+      "parameters": {
+        "criterion": "gini",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 3,
+          "Fatal": 20
+        },
+        "max_depth": 20,
+        "min_samples_split": 100,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0001,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C41",
+      "block": "structure",
+      "parameters": {
+        "criterion": "entropy",
+        "class_weight": "balanced",
+        "max_depth": 20,
+        "min_samples_split": 100,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0001,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    },
+    {
+      "candidate_id": "C42",
+      "block": "structure",
+      "parameters": {
+        "criterion": "log_loss",
+        "class_weight": {
+          "Slight": 1,
+          "Serious": 2,
+          "Fatal": 5
+        },
+        "max_depth": 20,
+        "min_samples_split": 100,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0001,
+        "random_state": 42,
+        "splitter": "best",
+        "max_features": null
+      }
+    }
+  ],
+  "planned_classifier_fits": 126,
+  "iteration_order": "variant_order, then configurations in stored order",
+  "selection_metric": "validation macro_f1",
+  "tie_rule": "keep first exact maximum",
+  "preprocessing_fit_split": "train",
+  "test_used_for_selection": false,
+  "fit_time_scope": "classifier.fit only",
+  "future_result_fields": [
+    "trial_order",
+    "variant_id",
+    "candidate_id",
+    "n_original_features",
+    "n_encoded_features",
+    "features",
+    "criterion",
+    "max_depth",
+    "min_samples_split",
+    "min_samples_leaf",
+    "class_weight",
+    "ccp_alpha",
+    "random_state",
+    "splitter",
+    "max_features",
+    "training_time_seconds",
+    "validation_accuracy",
+    "validation_macro_precision",
+    "validation_macro_recall",
+    "validation_macro_f1",
+    "validation_weighted_f1",
+    "validation_slight_precision",
+    "validation_slight_recall",
+    "validation_slight_f1_score",
+    "validation_serious_precision",
+    "validation_serious_recall",
+    "validation_serious_f1_score",
+    "validation_fatal_precision",
+    "validation_fatal_recall",
+    "validation_fatal_f1_score",
+    "tree_depth",
+    "node_count",
+    "decision_node_count",
+    "leaf_count"
+  ],
+  "future_results": "thucnghiemdecisiontree/metrics/huanluyen/ (new, refuse overwrite)",
+  "future_evaluation_function": "src.evaluation.evaluate_predictions"
+}

@@ -1,0 +1,11 @@
+# Artifact ban giao rieng; giu nguyen file tren dia.
+/models/**
+/metrics/huanluyen/tientrinh.joblib
+/metrics/huanluyen/thongtinthucnghiem.json
+/metrics/danhgia/dudoantrain.csv
+/metrics/danhgia/dudoanvalidation.csv
+/metrics/danhgia/dudoantest.csv
+
+# Ban Notebook thuc nghiem trung noi dung; giu rieng de truy vet.
+# Ban chinh thuc de commit: /notebooks/decision_tree.ipynb o goc repository.
+/notebooks/decision_tree.ipynb
